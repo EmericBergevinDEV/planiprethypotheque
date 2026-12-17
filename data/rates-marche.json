@@ -1,10 +1,10 @@
 {
   "source": "Banque du Canada",
   "date": "2026-12-16",
-  "prime": null,
+  "prime": 4.95,
   "conventionnel_1an": null,
   "conventionnel_3ans": 6.05,
   "conventionnel_5ans": 6.19,
-  "obligation_5ans": 3.25,
-  "genere_le": "2026-12-16T20:05:14.043Z"
+  "obligation_5ans": 3.27,
+  "genere_le": "2026-12-17T16:59:41.145Z"
 }
